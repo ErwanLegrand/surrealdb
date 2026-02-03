@@ -120,7 +120,7 @@ http = "1.1.0"
 humantime = "2.3.0"
 indexmap = "2.1.0"
 jemallocator = { version = "0.6.0", package = "tikv-jemallocator" }
-jsonwebtoken = "9.3.0"
+jsonwebtoken = "10.3.0"
 linfa-linalg = "=0.2.1"
 md-5 = "0.10.6"
 nanoid = "0.4.0"
